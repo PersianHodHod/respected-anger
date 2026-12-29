@@ -1,0 +1,29 @@
+{
+  "name": "respected-anger",
+  "version": "1.0.0",
+  "description": "Not all angers...",
+  "main": "script.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MmiF/respected-anger.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/MmiF/respected-anger/issues"
+  },
+  "homepage": "https://github.com/MmiF/respected-anger#readme",
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  },
+  "dependencies": {
+    "bootstrap": "5.3",
+    "zod": "^4.6.7"
+  }
+}

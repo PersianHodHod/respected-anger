@@ -1,3 +1,5 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+
 body.light-mode {
   background-color: #ffffff;
   color: #000000;
@@ -7,7 +9,12 @@ body.dark-mode {
   background-color: #121212;
   color: #f0f0f0;
 }
-
+body.light-mode {
+  .modal-body,
+  .modal-header {
+    background-color: #eee;
+  }
+}
 #maskContainer img {
   cursor: pointer;
   transition: transform 0.2s;
@@ -61,5 +68,7 @@ body.dark-mode #storySource {
 }
 
 .modal-content {
-  transition: background-color 0.3s ease, color 0.3s ease;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
 }
